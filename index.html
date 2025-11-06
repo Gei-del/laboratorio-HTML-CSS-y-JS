@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Contador</h1>
+    </header>
+ <main>
+    <h1>Contador</h1>
+
+    <!-- contador en un input de solo lectura -->
+    <form>
+      <label for="contador" style="display:none;">Valor del contador</label>
+      <input type="text" id="contador" value="0" readonly>
+    </form>
+
+    <!-- botones en una lista semántica -->
+    <ul>
+      <li><button type="button" id="incrementar">Incrementar</button></li>
+      <li><button type="button" id="decrementar">Decrementar</button></li>
+    </ul>
+  </main>
+    <script src="script.js"></script>
+    
+</body>
+</html>
